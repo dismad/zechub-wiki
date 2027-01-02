@@ -22108,5 +22108,13 @@
     "MinerFees": 8.000000000000001e-6,
     "NsmContribution": 0.000012,
     "TxCount": 2
+  },
+  {
+    "Date": "01/02/2027",
+    "Block": 3740960,
+    "Fees": 0.000577,
+    "MinerFees": 0.00023080000000000003,
+    "NsmContribution": 0.0003462,
+    "TxCount": 7
   }
 ]
